@@ -2,3 +2,4 @@
 # Add scatter plot function
 # Add pie chart function
 # Add histogram function
+# Add heatmap function
