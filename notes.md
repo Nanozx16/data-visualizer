@@ -34,3 +34,4 @@
 # Add progress bar for large files
 # Add logging
 # Add error handling for bad CSV
+# Add unit tests for loader
