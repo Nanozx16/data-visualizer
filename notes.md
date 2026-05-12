@@ -25,3 +25,4 @@
 # Add interactive plots with plotly
 # Add subplot grid layout
 # Add chart title and labels
+# Add legend customization
