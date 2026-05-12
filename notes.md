@@ -31,3 +31,4 @@
 # Add CLI argument parser
 # Add config file support
 # Add batch processing mode
+# Add progress bar for large files
