@@ -43,3 +43,4 @@
 # Add Jupyter notebook example
 # Add Docker support
 # Add CI workflow
+# Fix encoding issue with CSV
