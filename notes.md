@@ -47,3 +47,4 @@
 # Fix memory leak on large files
 # Optimize rendering speed
 # Refactor charts into Chart class
+# Add type hints
