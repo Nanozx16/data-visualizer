@@ -30,3 +30,4 @@
 # Add dark theme for charts
 # Add CLI argument parser
 # Add config file support
+# Add batch processing mode
