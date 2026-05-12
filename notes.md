@@ -33,3 +33,4 @@
 # Add batch processing mode
 # Add progress bar for large files
 # Add logging
+# Add error handling for bad CSV
