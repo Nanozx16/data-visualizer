@@ -3,3 +3,4 @@
 # Add pie chart function
 # Add histogram function
 # Add heatmap function
+# Add box plot function
