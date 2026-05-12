@@ -36,3 +36,4 @@
 # Add error handling for bad CSV
 # Add unit tests for loader
 # Add unit tests for charts
+# Add sample datasets
