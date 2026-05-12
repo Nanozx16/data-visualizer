@@ -39,3 +39,4 @@
 # Add sample datasets
 # Add README with examples
 # Add .gitignore
+# Add Makefile
