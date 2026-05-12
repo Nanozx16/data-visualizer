@@ -41,3 +41,4 @@
 # Add .gitignore
 # Add Makefile
 # Add Jupyter notebook example
+# Add Docker support
