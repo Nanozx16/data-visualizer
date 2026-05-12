@@ -23,3 +23,4 @@
 # Add export chart to PDF
 # Add export chart to SVG
 # Add interactive plots with plotly
+# Add subplot grid layout
