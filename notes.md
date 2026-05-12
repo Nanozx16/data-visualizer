@@ -42,3 +42,4 @@
 # Add Makefile
 # Add Jupyter notebook example
 # Add Docker support
+# Add CI workflow
