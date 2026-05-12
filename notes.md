@@ -7,3 +7,4 @@
 # Add violin plot function
 # Add area chart function
 # Add bubble chart function
+# Add correlation matrix
