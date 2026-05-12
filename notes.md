@@ -10,3 +10,4 @@
 # Add correlation matrix
 # Add missing value detection
 # Add data summary stats
+# Add column type detection
