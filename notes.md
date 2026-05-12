@@ -40,3 +40,4 @@
 # Add README with examples
 # Add .gitignore
 # Add Makefile
+# Add Jupyter notebook example
