@@ -21,3 +21,4 @@
 # Add rolling average
 # Add export chart to PNG
 # Add export chart to PDF
+# Add export chart to SVG
