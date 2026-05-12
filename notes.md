@@ -16,3 +16,4 @@
 # Add normalization function
 # Add date parsing support
 # Add multi-file merge
+# Add filter by column value
