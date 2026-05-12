@@ -22,3 +22,4 @@
 # Add export chart to PNG
 # Add export chart to PDF
 # Add export chart to SVG
+# Add interactive plots with plotly
