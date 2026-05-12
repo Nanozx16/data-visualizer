@@ -37,3 +37,4 @@
 # Add unit tests for loader
 # Add unit tests for charts
 # Add sample datasets
+# Add README with examples
