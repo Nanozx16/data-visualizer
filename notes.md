@@ -17,3 +17,4 @@
 # Add date parsing support
 # Add multi-file merge
 # Add filter by column value
+# Add group-by aggregation
