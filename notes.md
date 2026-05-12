@@ -45,3 +45,4 @@
 # Add CI workflow
 # Fix encoding issue with CSV
 # Fix memory leak on large files
+# Optimize rendering speed
