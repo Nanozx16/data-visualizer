@@ -19,3 +19,4 @@
 # Add filter by column value
 # Add group-by aggregation
 # Add rolling average
+# Add export chart to PNG
