@@ -13,3 +13,4 @@
 # Add column type detection
 # Add data cleaning utilities
 # Add outlier detection
+# Add normalization function
