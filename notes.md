@@ -44,3 +44,4 @@
 # Add Docker support
 # Add CI workflow
 # Fix encoding issue with CSV
+# Fix memory leak on large files
