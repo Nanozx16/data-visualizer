@@ -1,3 +1,4 @@
 # Add line chart function
 # Add scatter plot function
 # Add pie chart function
+# Add histogram function
