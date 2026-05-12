@@ -4,3 +4,4 @@
 # Add histogram function
 # Add heatmap function
 # Add box plot function
+# Add violin plot function
