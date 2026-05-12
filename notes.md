@@ -15,3 +15,4 @@
 # Add outlier detection
 # Add normalization function
 # Add date parsing support
+# Add multi-file merge
