@@ -28,3 +28,4 @@
 # Add legend customization
 # Add color palette support
 # Add dark theme for charts
+# Add CLI argument parser
