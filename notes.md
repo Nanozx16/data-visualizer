@@ -5,3 +5,4 @@
 # Add heatmap function
 # Add box plot function
 # Add violin plot function
+# Add area chart function
